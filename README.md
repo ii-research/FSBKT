@@ -2,7 +2,6 @@
 
 The implementation of the paper *FSBKT: Federated Structural and Behavioral Prototype Learning for Privacy-Preserving Knowledge Tracing.*
 
-This repository is maintained by [II-Research](https://github.com/ii-research), University of Tsukuba.
 
 ## Abstract
 
